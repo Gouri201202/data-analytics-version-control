@@ -1,0 +1,10 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Data files
+*.csv
+
+# OS or editor files
+.DS_Store
+Thumbs.db
